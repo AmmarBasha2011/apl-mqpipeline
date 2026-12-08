@@ -1,0 +1,20 @@
+{
+  "name": "mqpipeline",
+  "package": "mqpipeline",
+  "version": "1.0.0",
+  "title": "مكتبة mqpipeline — مكتبة mqpipeline للغة APL للغة APL",
+  "description": "مكتبة mqpipeline للغة APL. كلمات عربية للغة APL تلف حزمة mqpipeline.",
+  "entry": "mqpipeline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mqpipeline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mqpipeline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mqpipeline"
+}
